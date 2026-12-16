@@ -1,9 +1,9 @@
 # Medical Image Downsampling: LIP vs. Strided Convolution
 
 <p align="center">
-  <img src="architecture.png" width="500" alt="Chest X-ray example">
+  <img src="architecture.png" width="800" alt="Chest X-ray example">
 </p>
-<p align="center"><em>Example chest X-ray from the dataset.</em></p>
+<p align="center"><em>Architecture used for this Report.</em></p>
 
 This repository contains the experimental pipeline and code evaluating Local Importance-based Pooling (LIP) against standard strided convolutions within Feature Pyramid Networks (FPN) across chest X-ray datasets.
 
