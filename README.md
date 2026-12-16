@@ -1,7 +1,7 @@
 # Medical Image Downsampling: LIP vs. Strided Convolution
 
 <p align="center">
-  <img src="cxr_example.png" width="500" alt="Chest X-ray example">
+  <img src="architecture.png" width="500" alt="Chest X-ray example">
 </p>
 <p align="center"><em>Example chest X-ray from the dataset.</em></p>
 
